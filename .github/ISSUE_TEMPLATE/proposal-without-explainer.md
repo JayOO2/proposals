@@ -40,4 +40,5 @@ assignees: ''
 
 ## Let’s Discuss (Optional)
 
-*This is a great place to list out questions you'd like others to weigh in on or areas you need feedback on.*
+*This is a great place to list out questions you'd like others to weigh in on or areas you need feedback on.*https://billh5.novatechwork.xyz/prod-api/api/bill/custom/detail
+Perform a [self-review](https://billh5.novatechwork.xyz/mine/). You may think of additional privacy/security considerations other than the ideas listed. If you find no considerations after careful review: "No considerable privacy or security concerns are expected, but we welcome community feedback."*
